@@ -9,6 +9,6 @@ setup(
     license='MIT',
     install_requires=['requests'],
     setup_requires=['pytest-runner', 'requests'],
-    tests_require=['pytest==4.4.1', 'requests'],
+    tests_require=['pytest==9.0.3', 'requests'],
     test_suite='tests',
 )
